@@ -1,0 +1,3 @@
+﻿claim_id,claim,evidence_label,source_id,exact_locator,confidence,episode_ids,notes
+CLM-0001,روایت انزوای دیاکو در ساختار روایی هرودوت آمده است.,Traditional,SRC-0001,"Herodotus, Histories 1.99",Needs critical source review,NTF-S01-E005,این ثبت، تأیید تاریخی مستقل نیست؛ روایت کلاسیک باید نقد شود.
+CLM-0002,شرح حصارهای اکباتان در روایت هرودوت آمده است.,Traditional,SRC-0002,"Herodotus, Histories 1.98",Needs critical source review,NTF-S01-E010; NTF-S01-E013,بازسازی بصری تفسیری است؛ نقشهٔ باستان‌شناختی قطعی تلقی نشود.

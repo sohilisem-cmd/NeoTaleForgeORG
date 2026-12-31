@@ -1,0 +1,11 @@
+{
+  "project": "NeoTaleForge",
+  "display_name": "NeoTaleForge | آتشکدهٔ روایات نوین",
+  "scope": "999 Short Episodes + Special Episodes",
+  "language": "fa",
+  "short_episode_count": 999,
+  "season_01_planned_episode_count": 35,
+  "scaffold_version": "1.0.0",
+  "seeded_canon_through_episode": 13,
+  "remote_github_repository_created": false
+}

@@ -1,0 +1,27 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.vscode/
+.idea/
+
+# Generated media and exports (track selectively when needed)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.aiff
+*.psd
+*.aep
+*.prproj
+exports/
+renders/
+cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
